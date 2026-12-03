@@ -90,7 +90,7 @@ EDA was performed using Python, Pandas, NumPy, Matplotlib, and Seaborn.
 
 
 ### 5. Power BI Dashboard
-*Coming Soon – Dashboard in Progress*
+
 - Category-wise Sales and Profit
 - Sub-Category-wise Profit
 - Top 10 Profitable Products
