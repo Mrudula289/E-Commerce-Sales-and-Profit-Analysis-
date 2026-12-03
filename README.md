@@ -76,14 +76,18 @@ EDA was performed using Python, Pandas, NumPy, Matplotlib, and Seaborn.
 ### 1. Category vs Profit Analysis 
 ![Dataset Overview](screenshot1.png)
 
-### 2. Sales and Profit Analysis
-![Sales and Profit Analysis](Screenshots/sales_profit_analysis.png)
+### 2. Sub-Category Wise Profit Analysis
+![Sales and Profit Analysis](screenshot2)
 
-### 3. Category-wise Analysis
-![Category Analysis](Screenshots/category_analysis.png)
+### 3. Top 10 Most Profitable Products
+![Category Analysis](screenshot3)
 
-### 4. SQL Query Results
-![SQL Analysis](Screenshots/sql_analysis.png)
+### 4. Monthly Sales Trend Analysis
+![SQL Analysis](screenshot4)
+
+### 5. Region Wise Profit Margin Analysis
+![SQL Analysis](screenshot5)
+
 
 ### 5. Power BI Dashboard
 *Coming Soon – Dashboard in Progress*
